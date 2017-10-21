@@ -52,6 +52,10 @@
 
 （以上資訊摘自此專案的計畫書，若有修改，以該計畫書為主）
 
+[1]: http://vtaiwan.tw
+[2]: http://join.gov.tw
+[3]: http://www.books.com.tw/products/F012527381
+
 ## 相關連結
 
 * [ggv@StoriesOnBoard](https://ggv.storiesonboard.com/)
