@@ -1,8 +1,8 @@
 [annotator-imgselect][annotator-imgselect] 結合 [imgAreaSelect][imgAreaSelect] 與 [Annotator][Annotator] ，靠 imgAreaSelect 產生選取範圍，借用 Annotator 的 Adder 等 UI 元件，繪出圖像上的 annotation 。
 
-imgAreaSelect 採 MIT 和 GPL 雙授權，商業使用時不會遇到問題。
+annotator-imgselect 採 Apache 授權，imgAreaSelect 採 MIT 和 GPL 雙授權。
 
-annotation 大概長這樣：
+生出來的 annotation 長這樣：
 
 ```
 {
