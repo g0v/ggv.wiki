@@ -12,7 +12,7 @@ annotorious 的 wiki 頁面除了[介紹這些工具][developers]，還有列出
 [rect_drag_selector]: https://github.com/annotorious/annotorious/blob/master/src/selection/rect_drag_selector.js
 [fancybox]: http://annotorious.github.io/latest/anno-fancybox.min.js
 
-[Annotation][annotatiton] 的結構大概是：
+[Annotation][annotation] 的結構大概是：
 
 ```javascript
 type Shape
