@@ -2,6 +2,6 @@
 
 annotorious 的 wiki 頁面除了[介紹這些工具][developers]，還有列出[專案架構][project-layout]。
 
-[colsure-library]: https://github.com/google/closure-library
+[closure-library]: https://github.com/google/closure-library
 [developers]: https://github.com/annotorious/annotorious/wiki/Developers
 [project-layout]: https://github.com/annotorious/annotorious/wiki/Project-Layout
